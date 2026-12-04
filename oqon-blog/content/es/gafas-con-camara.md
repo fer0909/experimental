@@ -5,11 +5,11 @@ slug: gafas-con-camara
 lang: es
 pair: glasses-with-camera
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-01-2048_a0585c74-b2de-49b5-9a11-1e67829d169c.jpg?v=1788895999
 imageAlt: Gafas inteligentes OQON VISION con cámara, vista de tres cuartos
 ---
-> Las gafas con cámara sirven para tomar fotos y grabar video desde tus ojos sin sacar el celular. La mayoría también trae audio para escuchar música y contestar llamadas sin nada dentro del oído. En Colombia hay dos franjas de precio: las de marcas internacionales, desde $1.860.000, y opciones como OQON VISION, a $350.000 de lanzamiento. Antes de comprar, revisa a dónde van tus fotos, si se enciende una luz al grabar, si sirven con fórmula y dónde se hace efectiva la garantía.
+> Las gafas con cámara sirven para tomar fotos y grabar video desde tus ojos sin sacar el celular. La mayoría también trae audio para escuchar música y contestar llamadas sin nada dentro del oído. En Colombia hay dos franjas de precio: las de marcas internacionales, desde $1.860.000, y opciones nacionales como OQON VISION, más accesibles. Antes de comprar, revisa a dónde van tus fotos, si se enciende una luz al grabar, si sirven con fórmula y dónde se hace efectiva la garantía.
 
 ## ¿Qué problema resuelven las gafas con cámara?
 
@@ -47,7 +47,7 @@ Precios de referencia publicados en 2026. Pueden cambiar según la tienda y la p
 | Ray-Ban Meta (Gen 2) | Desde $1.860.000 | [Enter.co, julio de 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Oakley Meta HSTN | Desde $1.940.000 | [Enter.co, julio de 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Ray-Ban Meta Optics (para fórmula) | Desde $2.080.000 | [Enter.co, julio de 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350.000 de lanzamiento (lista $500.000) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | Consulta el precio vigente en oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 ## Qué revisar antes de comprar unas gafas con cámara
 

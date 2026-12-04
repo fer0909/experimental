@@ -5,11 +5,11 @@ slug: que-hacen-gafas-inteligencia-artificial
 lang: es
 pair: what-ai-glasses-do
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: Vista lateral de las gafas inteligentes OQON VISION con marco negro brillante, el logo OQON en la varilla derecha y lentes transparentes, sobre fondo blanco
 ---
-> Las gafas con Inteligencia Artificial son unas gafas normales con un asistente que te responde al oído, sin sacar el celular. Las OQON VISION toman fotos y video con las manos libres, describen lo que tienes enfrente a partir de una foto, graban notas de voz, te dan recordatorios al oído y reproducen música y llamadas por audio de oído abierto. Cuestan $350.000 COP de lanzamiento (precio de lista $500.000 COP).
+> Las gafas con Inteligencia Artificial son unas gafas normales con un asistente que te responde al oído, sin sacar el celular. Las OQON VISION toman fotos y video con las manos libres, describen lo que tienes enfrente a partir de una foto, graban notas de voz, te dan recordatorios al oído y reproducen música y llamadas por audio de oído abierto.
 
 ## La pregunta de fondo: ¿para qué me sirven?
 
@@ -79,9 +79,8 @@ Para que no compres por una expectativa equivocada:
 
 Sí. Las gafas traen lentes transparentes y oscuros sin fórmula. Si usas lentes todos los días, los lentes con fórmula se montan en ópticas aliadas (hay 10 en Colombia) y se venden por separado. Te lo explicamos en detalle en [gafas inteligentes con fórmula](/gafas-inteligentes-con-formula/).
 
-## Precio, compra y garantías
+## Compra y garantías
 
-- **Precio:** $350.000 COP de lanzamiento (lista $500.000 COP).
 - **Compra:** pago por anticipado con tarjeta, Bre-B o PSE en oqonlabs.com. Envío nacional en Colombia; el costo y el tiempo dependen de la ciudad (no hay envío a Amazonas, Vichada ni San Andrés).
 - **Devolución:** 30 días con reembolso del 100%.
 - **Garantía:** 30 días contra defectos de fabricación, atendida en Colombia.
@@ -121,6 +120,6 @@ Sí, con ambos.
 
 Sí. Un LED de actividad se enciende siempre que la cámara está activa y no se puede apagar.
 
-### ¿Cuánto cuestan y qué pasa si no me convencen?
+### ¿Cómo se compran y qué pasa si no me convencen?
 
-Cuestan $350.000 COP de lanzamiento (lista $500.000 COP). Tienes 30 días para devolverlas con reembolso del 100% y 30 días de garantía contra defectos de fabricación en Colombia.
+Se compran en oqonlabs.com con pago por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas con reembolso del 100% y 30 días de garantía contra defectos de fabricación en Colombia.

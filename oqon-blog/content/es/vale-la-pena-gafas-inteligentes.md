@@ -5,11 +5,11 @@ slug: vale-la-pena-gafas-inteligentes
 lang: es
 pair: are-smart-glasses-worth-it
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-02-2048_56a2656a-fae2-4d0d-b38a-73ed4e150eb4.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION con montura negra brillante y lentes oscuros, vistas de tres cuartos, con la cámara y el LED de actividad en las esquinas del marco y el logo de OQON en la varilla
 ---
-> Comprar gafas inteligentes vale la pena si a diario tienes las manos ocupadas y necesitas tomar fotos, contestar llamadas, escuchar música o recibir recordatorios sin sacar el celular. No vale la pena si buscas una pantalla frente a los ojos o si solo las usarías de vez en cuando. En Colombia los precios van desde $350.000 de lanzamiento con OQON VISION (lista $500.000) hasta más de $1.860.000 en otras marcas. La clave es pagar por lo que vas a usar todos los días.
+> Comprar gafas inteligentes vale la pena si a diario tienes las manos ocupadas y necesitas tomar fotos, contestar llamadas, escuchar música o recibir recordatorios sin sacar el celular. No vale la pena si buscas una pantalla frente a los ojos o si solo las usarías de vez en cuando. En Colombia hay opciones nacionales como OQON VISION y marcas internacionales que superan $1.860.000. La clave es pagar por lo que vas a usar todos los días.
 
 ## La respuesta corta: depende de tus manos, no de la tecnología
 
@@ -44,7 +44,7 @@ El rango es amplio. Estos son precios de referencia verificados en la fuente:
 |---|---|---|
 | Ray-Ban Meta (Gen 2) | Desde $1.860.000 | [Enter.co, julio de 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Oakley Meta HSTN | Desde $1.940.000 | [Enter.co, julio de 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350.000 de lanzamiento (lista $500.000) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | Consulta el precio vigente en oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Para comparar más opciones, revisa [gafas inteligentes en Colombia: precios y opciones](/gafas-inteligentes-colombia-precios/) y, si estabas mirando el modelo más conocido, [alternativa a las Ray-Ban Meta en Colombia](/alternativa-ray-ban-meta-colombia/).
 
@@ -91,7 +91,7 @@ Sí, si tienes un uso diario claro en el que necesitas las manos libres: captura
 
 ### ¿Vale la pena pagar más de $1.800.000 por unas gafas inteligentes?
 
-Depende de si vas a usar lo que ese precio incluye. Si necesitas capturar con las manos libres, audio, llamadas y asistente de voz, hay opciones como OQON VISION a $350.000 de lanzamiento (precio de lista $500.000).
+Depende de si vas a usar lo que ese precio incluye. Si necesitas capturar con las manos libres, audio, llamadas y asistente de voz, hay opciones nacionales más accesibles como OQON VISION; consulta el precio vigente en oqonlabs.com.
 
 ### ¿Las gafas inteligentes graban sin que nadie lo sepa?
 

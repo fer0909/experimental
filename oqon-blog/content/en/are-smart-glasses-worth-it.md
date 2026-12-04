@@ -5,11 +5,11 @@ slug: are-smart-glasses-worth-it
 lang: en
 pair: vale-la-pena-gafas-inteligentes
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-02-2048_56a2656a-fae2-4d0d-b38a-73ed4e150eb4.jpg?v=1788896060
 imageAlt: Three-quarter view of OQON VISION smart glasses with a glossy black frame and dark lenses, showing the camera and activity LED at the corners of the frame and the OQON logo on the temple
 ---
-> Smart glasses are worth it if your hands are busy several times a day and you want to take photos, answer calls, listen to music or get reminders without reaching for your phone. They're not worth it if you expect a screen in front of your eyes or you'd only wear them once in a while. Prices range widely: Ray-Ban Meta (Gen 2) starts at $379 in the U.S., while OQON VISION costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> Smart glasses are worth it if your hands are busy several times a day and you want to take photos, answer calls, listen to music or get reminders without reaching for your phone. They're not worth it if you expect a screen in front of your eyes or you'd only wear them once in a while. For reference, Ray-Ban Meta (Gen 2) starts at $379 in the U.S. OQON VISION is currently sold and shipped in Colombia.
 
 ## The short answer: it's about your hands, not the tech
 
@@ -44,7 +44,7 @@ The price spread is wide. For reference, from sources we checked:
 |---|---|---|
 | Ray-Ban Meta (Gen 2) | From $379 (U.S.) | [Android Central](https://www.androidcentral.com/wearables/ray-ban-meta-gen-2) |
 | Ray-Ban Meta (Gen 2) in Colombia | From $1,860,000 COP | [Enter.co, July 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350,000 COP at launch (list $500,000 COP); sold and shipped in Colombia | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | Sold and shipped in Colombia; see the current price at oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Android Central also notes that prescription, polarized or transition lenses push the price up. If you're weighing the best-known option, read [what to compare in a Ray-Ban Meta alternative](/en/ray-ban-meta-alternatives/), and for budget picks see [affordable smart glasses](/en/affordable-smart-glasses/).
 

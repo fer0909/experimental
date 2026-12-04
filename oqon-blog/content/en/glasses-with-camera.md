@@ -5,7 +5,7 @@ slug: glasses-with-camera
 lang: en
 pair: gafas-con-camara
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-01-2048_a0585c74-b2de-49b5-9a11-1e67829d169c.jpg?v=1788895999
 imageAlt: OQON VISION smart glasses with a built-in camera, three-quarter view
 ---
@@ -46,7 +46,7 @@ Published reference prices. They change by retailer and promotion.
 | --- | --- | --- |
 | Ray-Ban Meta (Gen 2), U.S. | From $379 | [Front Desk Review, June 2026](https://frontdeskreview.com/product/smart-glasses/ray-ban-meta-gen-2/) |
 | Ray-Ban Meta (Gen 2), Colombia | From $1,860,000 COP | [Enter.co, July 2026](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION, Colombia | $350,000 COP launch price (list $500,000 COP) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION, Colombia | See the current price at oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 ## Six things to check before you buy
 

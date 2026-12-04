@@ -5,11 +5,11 @@ slug: how-to-record-pov-videos
 lang: en
 pair: grabar-en-primera-persona-sin-gopro
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-06-2048_238c5cf5-d799-4116-9e3a-b587a9139b23.jpg?v=1788896061
 imageAlt: OQON VISION smart glasses seen from behind, glossy black frame with clear lenses and the temples open, where the open-ear audio and touch controls sit
 ---
-> To record POV (point-of-view) videos without an action cam, you have two options: get your phone as close to your eyes or chest as you can with a mount (a phone clip on a ball cap's brim, a neck mount or a chest harness), or wear camera glasses, which already record at eye level. A phone works if you already own one and don't mind rigging a mount and the risk of a drop; camera glasses work when you want to film everyday moments without setting anything up. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> To record POV (point-of-view) videos without an action cam, you have two options: get your phone as close to your eyes or chest as you can with a mount (a phone clip on a ball cap's brim, a neck mount or a chest harness), or wear camera glasses, which already record at eye level. A phone works if you already own one and don't mind rigging a mount and the risk of a drop; camera glasses work when you want to film everyday moments without setting anything up. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION is currently sold and shipped in Colombia.
 
 ## What a POV video is, and why people watch it
 

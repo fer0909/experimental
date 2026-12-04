@@ -5,11 +5,11 @@ slug: gafas-para-moto-y-ciclismo
 lang: es
 pair: smart-glasses-for-cycling
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-03-2048_16b121ea-2219-40f9-ad31-3eebbaf546bf.jpg?v=1788896060
 imageAlt: Vista frontal de las gafas inteligentes OQON VISION con montura negra brillante y lentes transparentes, con la cámara en una esquina del marco y el LED de actividad en la otra
 ---
-> Las gafas con cámara sirven para moto y ciclismo si las usas para lo que hacen bien: grabar tu ruta desde tu punto de vista con un doble toque antes de arrancar, contestar una llamada sin sacar el celular y escuchar música o un recordatorio con el oído libre para seguir oyendo el tráfico. No reemplazan el casco ni unas gafas o un visor de protección certificados, y no deberías manipularlas mientras vas rodando. En Colombia el Código Nacional de Tránsito permite hablar por teléfono al conducir solo con accesorios de manos libres. OQON VISION cuesta $350.000 de lanzamiento (precio de lista $500.000).
+> Las gafas con cámara sirven para moto y ciclismo si las usas para lo que hacen bien: grabar tu ruta desde tu punto de vista con un doble toque antes de arrancar, contestar una llamada sin sacar el celular y escuchar música o un recordatorio con el oído libre para seguir oyendo el tráfico. No reemplazan el casco ni unas gafas o un visor de protección certificados, y no deberías manipularlas mientras vas rodando. En Colombia el Código Nacional de Tránsito permite hablar por teléfono al conducir solo con accesorios de manos libres.
 
 ## Lo que la gente busca cuando escribe "gafas para moto" o "gafas para ciclismo"
 

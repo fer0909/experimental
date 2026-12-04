@@ -5,7 +5,7 @@ slug: barber-marketing-pov-content
 lang: en
 pair: marketing-para-barberias-contenido-pov
 date: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-04-2048_9d383028-2f82-4643-8274-23425db388c8.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses with a black frame, side view of the temple showing the touch indicators used to control audio
 ---
@@ -100,7 +100,7 @@ Yes. Prescription lenses are fitted at partner opticians and sold separately. Th
 
 ### Where can I buy them?
 
-OQON VISION is currently sold and shipped in Colombia. Launch price is $350,000 COP (list $500,000 COP), paid upfront by card, Bre-B or PSE. There's a 30-day return with a 100% refund and a 30-day warranty against manufacturing defects, honored in Colombia.
+OQON VISION is currently sold and shipped in Colombia. Payment is upfront by card, Bre-B or PSE. There's a 30-day return with a 100% refund and a 30-day warranty against manufacturing defects, honored in Colombia.
 
 ### Do you sell to shops with several barbers?
 

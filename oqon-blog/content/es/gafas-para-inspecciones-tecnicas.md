@@ -5,11 +5,11 @@ slug: gafas-para-inspecciones-tecnicas
 lang: es
 pair: inspection-glasses-hands-free-documentation
 date: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-02-2048_56a2656a-fae2-4d0d-b38a-73ed4e150eb4.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION con lentes oscuros, vista de tres cuartos con la cámara y el LED de actividad en las esquinas del marco
 ---
-> Unas gafas con cámara te permiten documentar una inspección con las dos manos libres: un toque toma una foto y un doble toque graba video, justo desde lo que estás mirando. Con OQON VISION (desde $350.000 COP de lanzamiento) las fotos y los videos quedan en las gafas hasta que los importas a tu celular por Wi-Fi directo, sin subirlos a ninguna nube, y capturar funciona sin internet. Sirven como apoyo para tu registro de trabajo; no reemplazan el criterio del inspector ni los requisitos de tu empresa o cliente.
+> Unas gafas con cámara te permiten documentar una inspección con las dos manos libres: un toque toma una foto y un doble toque graba video, justo desde lo que estás mirando. Con OQON VISION las fotos y los videos quedan en las gafas hasta que los importas a tu celular por Wi-Fi directo, sin subirlos a ninguna nube, y capturar funciona sin internet. Sirven como apoyo para tu registro de trabajo; no reemplazan el criterio del inspector ni los requisitos de tu empresa o cliente.
 
 ## ¿Qué problema resuelven en una inspección?
 
@@ -85,9 +85,9 @@ Son IPX5: resisten sudor y lluvia, pero no son sumergibles. Funcionan con Androi
 
 Sí. Los lentes formulados se montan en ópticas aliadas y se venden por separado. Hay 10 ópticas aliadas en Colombia.
 
-### ¿Cuánto cuestan y qué pasa si no me sirven?
+### ¿Cómo se compran y qué pasa si no me sirven?
 
-OQON VISION cuesta $350.000 COP de lanzamiento (precio de lista $500.000 COP). El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
+El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
 
 ### ¿Venden para empresas?
 

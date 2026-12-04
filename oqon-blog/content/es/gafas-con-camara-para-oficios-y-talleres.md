@@ -5,11 +5,11 @@ slug: gafas-con-camara-para-oficios-y-talleres
 lang: es
 pair: smart-glasses-for-tradespeople
 date: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-07-2048_4ae15e52-d492-47d6-9f75-df314423d088.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION plegadas sobre fondo blanco, con marco negro, lentes transparentes y la cámara visible en la esquina izquierda del marco
 ---
-> Unas gafas con cámara sirven en un oficio o taller para registrar el antes, el durante y el después de cada trabajo sin soltar la herramienta: un toque toma una foto y un doble toque graba video. OQON VISION (desde $350.000 COP de lanzamiento) guarda el material en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Úsalas solo con el conocimiento de las personas presentes y con permiso del cliente para fotografiar su espacio.
+> Unas gafas con cámara sirven en un oficio o taller para registrar el antes, el durante y el después de cada trabajo sin soltar la herramienta: un toque toma una foto y un doble toque graba video. OQON VISION guarda el material en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Úsalas solo con el conocimiento de las personas presentes y con permiso del cliente para fotografiar su espacio.
 
 ## El problema: el trabajo bien hecho que nadie puede comprobar
 
@@ -105,6 +105,6 @@ Son IPX5: resisten sudor y lluvia, pero no son sumergibles.
 
 Sí. Los lentes formulados se montan en ópticas aliadas y se venden por separado.
 
-### ¿Cuánto cuestan y qué pasa si no me sirven?
+### ¿Cómo se compran y qué pasa si no me sirven?
 
-OQON VISION cuesta $350.000 COP de lanzamiento (precio de lista $500.000 COP). El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
+El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.

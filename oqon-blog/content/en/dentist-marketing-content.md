@@ -5,7 +5,7 @@ slug: dentist-marketing-content
 lang: en
 pair: marketing-para-odontologos-contenido
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-06-2048_238c5cf5-d799-4116-9e3a-b587a9139b23.jpg?v=1788896061
 imageAlt: OQON VISION smart glasses with a black frame and clear lenses, seen from behind showing the temples and the inside of the frame
 ---
@@ -102,9 +102,9 @@ Yes. The activity LED lights up whenever the camera is active and can't be turne
 
 Yes. Prescription lenses are fitted at partner opticians and sold separately. There are 10 partner opticians in Colombia.
 
-### How much do they cost, and what if they don't work for me?
+### How do I buy them, and what if they don't work for me?
 
-OQON VISION is currently sold and shipped in Colombia, at a launch price of $350.000 COP (list price $500.000 COP). Payment is upfront by card, Bre-B or PSE. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.
+OQON VISION is currently sold and shipped in Colombia. Payment is upfront by card, Bre-B or PSE. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.
 
 ### Do you sell to clinics with several professionals?
 

@@ -5,7 +5,7 @@ slug: conduccion-osea-vs-audio-abierto
 lang: es
 pair: open-ear-headphones-vs-audio-glasses
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-03-2048_16b121ea-2219-40f9-ad31-3eebbaf546bf.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION con marco negro, vista frontal con la cámara en la esquina del marco y las varillas claras
 ---
@@ -63,7 +63,7 @@ OQON VISION son gafas de uso diario con Inteligencia Artificial para capturar, p
 - **Para la calle:** IPX5, resisten sudor y lluvia, pero no son sumergibles. Funcionan con Android y con iPhone e incluyen lentes transparentes y oscuros.
 - **Con fórmula:** son compatibles; los lentes formulados se montan en ópticas aliadas y se venden por separado. Hay 10 ópticas aliadas en Colombia.
 
-Cuestan $350.000 COP de lanzamiento (precio de lista $500.000). El pago es por anticipado con tarjeta, Bre-B o PSE en oqonlabs.com.
+El pago es por anticipado con tarjeta, Bre-B o PSE en oqonlabs.com.
 
 ## Qué revisar antes de comprar (sea cual sea la opción)
 

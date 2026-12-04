@@ -5,11 +5,11 @@ slug: gafas-inteligentes-con-formula
 lang: es
 pair: prescription-smart-glasses
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-08-2048_bd126588-efb0-4c0e-8acf-12bec694df08.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION vistas desde atrás, con marco negro, lentes transparentes y la cámara en la esquina derecha del marco, sobre fondo blanco
 ---
-> Sí: las gafas inteligentes se pueden usar con fórmula. En OQON VISION, los lentes con fórmula se montan en ópticas aliadas (hay 10 en Colombia) y se venden por separado. Llevas tu fórmula vigente, la óptica talla los lentes para tu vista y tus gafas con cámara, audio y asistente de Inteligencia Artificial pasan a ser también tus gafas de todos los días. Precio de las gafas: desde $350.000 COP de lanzamiento.
+> Sí: las gafas inteligentes se pueden usar con fórmula. En OQON VISION, los lentes con fórmula se montan en ópticas aliadas (hay 10 en Colombia) y se venden por separado. Llevas tu fórmula vigente, la óptica talla los lentes para tu vista y tus gafas con cámara, audio y asistente de Inteligencia Artificial pasan a ser también tus gafas de todos los días.
 
 ## El problema: no quieres escoger entre ver bien y tener tecnología
 
@@ -99,6 +99,6 @@ Sí, con ambos.
 
 Son IPX5: resisten sudor y lluvia, pero no son sumergibles.
 
-### ¿Cuánto cuestan las gafas y qué pasa si no me sirven?
+### ¿Cómo se compran las gafas y qué pasa si no me sirven?
 
-Cuestan $350.000 COP de lanzamiento (precio de lista $500.000 COP), con pago por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas con reembolso del 100% y 30 días de garantía contra defectos de fabricación en Colombia.
+El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas con reembolso del 100% y 30 días de garantía contra defectos de fabricación en Colombia.

@@ -5,11 +5,11 @@ slug: marketing-para-barberias-contenido-pov
 lang: es
 pair: barber-marketing-pov-content
 date: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-04-2048_9d383028-2f82-4643-8274-23425db388c8.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION con marco negro, vista lateral de la varilla con los indicadores táctiles para controlar el audio
 ---
-> Para grabar tus cortes en primera persona sin soltar la máquina ni la tijera, necesitas una cámara que viaje a la altura de tus ojos. Unas gafas con cámara como OQON VISION (desde $350.000 COP de lanzamiento) toman una foto con un toque y graban video con doble toque, con las dos manos libres, y el material queda en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Graba siempre con el consentimiento del cliente: es la base de cualquier contenido de barbería.
+> Para grabar tus cortes en primera persona sin soltar la máquina ni la tijera, necesitas una cámara que viaje a la altura de tus ojos. Unas gafas con cámara como OQON VISION toman una foto con un toque y graban video con doble toque, con las dos manos libres, y el material queda en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Graba siempre con el consentimiento del cliente: es la base de cualquier contenido de barbería.
 
 ## El problema: tu mejor contenido pasa cuando tienes las manos ocupadas
 
@@ -98,9 +98,9 @@ Las fotos y los videos, sí. El asistente de voz necesita cuenta OQON, la app ab
 
 Sí. Los lentes formulados se montan en ópticas aliadas y se venden por separado. Hay 10 ópticas aliadas en Colombia.
 
-### ¿Cuánto cuestan y qué pasa si no me sirven?
+### ¿Cómo se compran y qué pasa si no me sirven?
 
-OQON VISION cuesta $350.000 COP de lanzamiento (precio de lista $500.000 COP). El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
+El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
 
 ### ¿Venden para barberías con varios barberos?
 

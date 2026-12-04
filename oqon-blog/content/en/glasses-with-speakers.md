@@ -5,11 +5,11 @@ slug: glasses-with-speakers
 lang: en
 pair: gafas-con-audifonos-integrados
 date: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-04-2048_9d383028-2f82-4643-8274-23425db388c8.jpg?v=1788896060
 imageAlt: Side profile of the right temple of OQON VISION glasses in glossy black, showing the row of dots that marks the touch area for play, pause, skipping tracks and adjusting volume
 ---
-> Glasses with speakers have small speakers built into the temples that aim sound toward your ear without covering it. You stream music and take calls over Bluetooth with nothing in your ears, and you still hear what's going on around you. OQON VISION adds a camera for hands-free photos and video and an AI voice assistant on top of that. It works with Android and iPhone, costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> Glasses with speakers have small speakers built into the temples that aim sound toward your ear without covering it. You stream music and take calls over Bluetooth with nothing in your ears, and you still hear what's going on around you. OQON VISION adds a camera for hands-free photos and video and an AI voice assistant on top of that. It works with Android and iPhone and is currently sold and shipped in Colombia.
 
 ## What are glasses with speakers?
 
@@ -79,9 +79,9 @@ Keeping your ears open doesn't protect them from loud audio. The [World Health O
 
 With open-ear audio, the temptation is to crank it up when it gets noisy. On a loud bus or a busy avenue, pause the music and pick it back up later. And when you're on the road, let your attention go to your surroundings first.
 
-## Price and where to buy
+## Where to buy
 
-OQON VISION costs $350,000 COP at launch (list price $500,000 COP). It is currently sold and shipped in Colombia:
+It is currently sold and shipped in Colombia:
 
 1. Order at [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision).
 2. Pay upfront by card, Bre-B or PSE.

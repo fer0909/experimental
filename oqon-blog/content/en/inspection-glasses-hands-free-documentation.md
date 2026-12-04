@@ -5,7 +5,7 @@ slug: inspection-glasses-hands-free-documentation
 lang: en
 pair: gafas-para-inspecciones-tecnicas
 date: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-02-2048_56a2656a-fae2-4d0d-b38a-73ed4e150eb4.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses with dark lenses, three-quarter view showing the camera and the activity LED at the corners of the frame
 ---
@@ -85,9 +85,9 @@ They're rated IPX5: they resist sweat and rain but aren't submersible. They work
 
 Yes. Prescription lenses are fitted at partner opticians and sold separately. There are 10 partner opticians in Colombia.
 
-### How much do they cost, and what if they don't work for me?
+### How do I buy them, and what if they don't work for me?
 
-OQON VISION is currently sold and shipped in Colombia. The launch price is $350,000 COP (list price $500,000 COP), paid upfront by card, Bre-B or PSE. You get a 30-day return with a 100% refund and a 30-day warranty against manufacturing defects, honored in Colombia.
+OQON VISION is currently sold and shipped in Colombia. Payment is upfront by card, Bre-B or PSE. You get a 30-day return with a 100% refund and a 30-day warranty against manufacturing defects, honored in Colombia.
 
 ### Do you sell to companies?
 

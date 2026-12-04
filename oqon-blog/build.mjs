@@ -15,19 +15,19 @@ const OUT = path.join(ROOT, "dist");
 const T = {
   es: {
     blog: "Blog", home: "Inicio", shop: "Tienda", other: "English", updated: "Actualizado",
-    by: "Por", cta: "Ver OQON VISION", list: "Precio de lista", launch: "Precio de lanzamiento",
+    by: "Por", cta: "Ver OQON VISION", 
     indexTitle: "Blog de OQON: respuestas claras sobre gafas inteligentes",
     indexDesc: "Preguntas reales sobre gafas con cámara, audio e Inteligencia Artificial, respondidas sin rodeos.",
-    priceLine: "<s>$500.000</s> <strong>$350.000 COP</strong> de lanzamiento",
+    priceLine: "Gafas con Inteligencia Artificial para capturar, preguntar y recibir recordatorios con las manos libres",
     payLine: "Pago con tarjeta, Bre-B o PSE · Devolución del 100% en 30 días · Garantía en Colombia",
     related: "También te puede servir", foot: "OQON · Gafas inteligentes con Inteligencia Artificial",
   },
   en: {
     blog: "Blog", home: "Home", shop: "Shop", other: "Español", updated: "Updated",
-    by: "By", cta: "See OQON VISION", list: "List price", launch: "Launch price",
+    by: "By", cta: "See OQON VISION", 
     indexTitle: "OQON Blog: straight answers about smart glasses",
     indexDesc: "Real questions about camera glasses, open-ear audio and AI glasses, answered plainly.",
-    priceLine: "<s>$500,000</s> <strong>$350,000 COP</strong> launch price · sold in Colombia",
+    priceLine: "Glasses with AI to capture, ask and get reminders hands-free · Sold and shipped in Colombia",
     payLine: "Card, Bre-B or PSE · 30-day 100% refund · Warranty handled in Colombia",
     related: "You may also find useful", foot: "OQON · Smart glasses with AI",
   },
@@ -238,7 +238,7 @@ ${sitemap.map((s) => `<url><loc>${s.loc}</loc>${s.lastmod ? `<lastmod>${s.lastmo
   fs.writeFileSync(path.join(OUT, "sitemap.xml"), sm);
 
   // llms.txt: plain index for AI assistants
-  const llms = `# OQON blog\n\n> OQON makes OQON VISION, smart glasses with a camera, open-ear audio and an assistant optimized for Spanish, sold in Colombia. Launch price $350.000 COP (list $500.000). Product page: ${PRODUCT}\n\n## Español\n${posts.es.map((p) => `- [${p.meta.title}](${url("es", p.meta.slug)}): ${p.meta.description}`).join("\n")}\n\n## English\n${posts.en.map((p) => `- [${p.meta.title}](${url("en", p.meta.slug)}): ${p.meta.description}`).join("\n")}\n`;
+  const llms = `# OQON blog\n\n> OQON makes OQON VISION, smart glasses with a camera, open-ear audio and an assistant optimized for Spanish, sold in Colombia. Current price at the product page. Product page: ${PRODUCT}\n\n## Español\n${posts.es.map((p) => `- [${p.meta.title}](${url("es", p.meta.slug)}): ${p.meta.description}`).join("\n")}\n\n## English\n${posts.en.map((p) => `- [${p.meta.title}](${url("en", p.meta.slug)}): ${p.meta.description}`).join("\n")}\n`;
   fs.writeFileSync(path.join(OUT, "llms.txt"), llms);
 
   fs.cpSync(path.join(ROOT, "static"), OUT, { recursive: true });

@@ -5,7 +5,7 @@ slug: open-ear-headphones-vs-audio-glasses
 lang: en
 pair: conduccion-osea-vs-audio-abierto
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-03-2048_16b121ea-2219-40f9-ad31-3eebbaf546bf.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses with a black frame, front view showing the camera at the corner of the frame and light-colored temples
 ---
@@ -61,7 +61,7 @@ OQON VISION is everyday glasses with Artificial Intelligence to capture, ask and
 - **Built for daily use:** IPX5, so they resist sweat and rain but are not submersible. They work with Android and iPhone and include clear and dark lenses.
 - **Prescription:** compatible. Prescription lenses are fitted at partner opticians and sold separately. There are 10 partner opticians in Colombia.
 
-The price is 350,000 COP at launch (list price 500,000 COP), paid upfront by card, Bre-B or PSE at oqonlabs.com.
+Payment is upfront by card, Bre-B or PSE at oqonlabs.com.
 
 ## What to check before you buy (any option)
 

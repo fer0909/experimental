@@ -1,15 +1,15 @@
 ---
 title: Gafas con audífonos integrados: llamadas y música sin nada en el oído
-description: Cómo funcionan las gafas con audífonos integrados, qué tan bien se oyen en llamadas y música, cuándo convienen y cuánto cuestan en Colombia. Con OQON VISION a $350.000 de lanzamiento.
+description: Cómo funcionan las gafas con audífonos integrados, qué tan bien se oyen en llamadas y música, cuándo convienen y cómo comprarlas en Colombia.
 slug: gafas-con-audifonos-integrados
 lang: es
 pair: glasses-with-speakers
 date: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-04-2048_9d383028-2f82-4643-8274-23425db388c8.jpg?v=1788896060
 imageAlt: Varilla derecha de las gafas OQON VISION vista de perfil, en negro brillante, con la fila de puntos que marca el área táctil para dar play, pausa, cambiar de canción y subir o bajar el volumen
 ---
-> Las gafas con audífonos integrados tienen pequeños parlantes en las varillas que dirigen el sonido hacia tu oído sin taparlo. Escuchas música y contestas llamadas por Bluetooth sin nada dentro del oído, y sigues oyendo lo que pasa a tu alrededor. OQON VISION suma a eso cámara para fotos y video con las manos libres y un asistente de voz con Inteligencia Artificial. Cuestan $350.000 de lanzamiento (precio de lista $500.000) y funcionan con Android y con iPhone.
+> Las gafas con audífonos integrados tienen pequeños parlantes en las varillas que dirigen el sonido hacia tu oído sin taparlo. Escuchas música y contestas llamadas por Bluetooth sin nada dentro del oído, y sigues oyendo lo que pasa a tu alrededor. OQON VISION suma a eso cámara para fotos y video con las manos libres y un asistente de voz con Inteligencia Artificial. Funcionan con Android y con iPhone.
 
 ## ¿Qué son las gafas con audífonos integrados?
 
@@ -79,9 +79,9 @@ Que el oído quede libre no lo protege de un volumen alto. La [Organización Mun
 
 Con audio abierto, la tentación es subir el volumen en lugares ruidosos. Si estás en un bus o en una avenida con mucho tráfico, mejor pausa la música y retómala después. Y en la vía, presta atención primero a lo que pasa a tu alrededor.
 
-## ¿Cuánto cuestan y cómo comprarlas?
+## ¿Cómo comprarlas?
 
-OQON VISION cuesta $350.000 de lanzamiento (precio de lista $500.000). Así las compras:
+Así las compras:
 
 1. Entra a [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision).
 2. Paga por anticipado con tarjeta, Bre-B o PSE.

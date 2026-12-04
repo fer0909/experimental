@@ -5,11 +5,11 @@ slug: gafas-inteligentes-colombia-precios
 lang: es
 pair: affordable-smart-glasses
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION de perfil, con el logo OQON grabado en la varilla negra y los lentes transparentes
 ---
-> En Colombia, las gafas inteligentes de marcas internacionales parten de $1.860.000 (Ray-Ban Meta Gen 2) y suben a $2.080.000 si las quieres con fórmula. También hay opciones nacionales más económicas, como OQON VISION, que cuesta $350.000 de lanzamiento (precio de lista $500.000). La diferencia de precio no es solo la marca: conviene comparar a dónde van tus fotos, si sirven con fórmula, el soporte en español y la garantía en el país.
+> En Colombia, las gafas inteligentes de marcas internacionales parten de $1.860.000 (Ray-Ban Meta Gen 2) y suben a $2.080.000 si las quieres con fórmula. También hay opciones nacionales más económicas, como OQON VISION (consulta el precio vigente en oqonlabs.com). La diferencia de precio no es solo la marca: conviene comparar a dónde van tus fotos, si sirven con fórmula, el soporte en español y la garantía en el país.
 
 ## ¿Cuánto cuestan las gafas inteligentes en Colombia?
 
@@ -20,7 +20,7 @@ Hoy el mercado colombiano tiene dos franjas claras. Los precios cambian según l
 | Ray-Ban Meta (Gen 2) | Desde $1.860.000 | [Portafolio](https://www.portafolio.co/tecnologia/las-gafas-ray-ban-meta-llegan-a-colombia-este-es-su-precio-y-lo-que-ofrecen-con-inteligencia-artificial-499123) |
 | Ray-Ban Meta para lentes formulados | Desde $2.080.000 | [Portafolio](https://www.portafolio.co/tecnologia/las-gafas-ray-ban-meta-llegan-a-colombia-este-es-su-precio-y-lo-que-ofrecen-con-inteligencia-artificial-499123) |
 | Oakley Meta HSTN | Desde $1.940.000 | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350.000 de lanzamiento (lista $500.000) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | Consulta el precio vigente en oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Las Ray-Ban Display, con pantalla, se venden solo en Estados Unidos según [Portafolio](https://www.portafolio.co/tecnologia/la-compania-meta-frena-el-despliegue-internacional-de-las-gafas-ray-ban-display-estas-serian-las-razones-485915), así que hoy no son una opción oficial en el país.
 
@@ -85,9 +85,9 @@ Si quieres ver cómo encaja en tu día a día, mira la [guía de gafas con cáma
 
 ### ¿Cuánto cuestan las gafas inteligentes en Colombia?
 
-Las de marcas internacionales parten de $1.860.000. OQON VISION cuesta $350.000 de lanzamiento, con precio de lista de $500.000.
+Las de marcas internacionales parten de $1.860.000. OQON VISION es una opción nacional más accesible; su precio vigente está en oqonlabs.com.
 
-### ¿Cuál es la diferencia entre unas gafas de $350.000 y unas de $1.860.000?
+### ¿Por qué unas gafas inteligentes cuestan mucho más que otras?
 
 Cambian la marca, el diseño y el ecosistema de cada fabricante. Lo importante es comparar lo que necesitas: dónde se guardan tus archivos, el idioma del asistente, la compatibilidad con fórmula y el soporte en Colombia.
 

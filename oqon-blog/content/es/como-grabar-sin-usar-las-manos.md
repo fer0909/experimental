@@ -5,11 +5,11 @@ slug: como-grabar-sin-usar-las-manos
 lang: es
 pair: how-to-record-hands-free
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-07-2048_4ae15e52-d492-47d6-9f75-df314423d088.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION plegadas, con montura negra brillante y lentes transparentes, vistas de frente con la cámara en una esquina del marco y el LED de actividad en la otra
 ---
-> Para grabar sin usar las manos hay cuatro métodos: el celular con temporizador o modo manos libres, el celular en un trípode o soporte, una cámara de acción con arnés de pecho o de cabeza, y unas gafas con cámara. El celular en trípode sirve cuando te quedas en un solo lugar; el arnés, cuando haces deporte; las gafas con cámara, cuando te mueves y quieres grabar lo que ves sin montar nada. Con OQON VISION un doble toque empieza a grabar video y otro toque lo detiene. Cuestan $350.000 de lanzamiento (precio de lista $500.000).
+> Para grabar sin usar las manos hay cuatro métodos: el celular con temporizador o modo manos libres, el celular en un trípode o soporte, una cámara de acción con arnés de pecho o de cabeza, y unas gafas con cámara. El celular en trípode sirve cuando te quedas en un solo lugar; el arnés, cuando haces deporte; las gafas con cámara, cuando te mueves y quieres grabar lo que ves sin montar nada. Con OQON VISION un doble toque empieza a grabar video y otro toque lo detiene.
 
 ## Por qué cuesta tanto grabar sin manos
 

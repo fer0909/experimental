@@ -5,11 +5,11 @@ slug: prescription-smart-glasses
 lang: en
 pair: gafas-inteligentes-con-formula
 date: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-08-2048_bd126588-efb0-4c0e-8acf-12bec694df08.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses seen from behind, with a black frame, clear lenses and the camera at the right corner of the frame, on a white background
 ---
-> Yes, camera-and-audio smart glasses can be used with a prescription. With OQON VISION, prescription lenses are fitted at partner opticians (10 in Colombia) and sold separately: you bring your current prescription, the optician cuts the lenses for your eyes, and your glasses with a camera, audio and Artificial Intelligence assistant become your everyday glasses too. The glasses start at $350,000 COP (launch price). OQON VISION is currently sold and shipped in Colombia.
+> Yes, camera-and-audio smart glasses can be used with a prescription. With OQON VISION, prescription lenses are fitted at partner opticians (10 in Colombia) and sold separately: you bring your current prescription, the optician cuts the lenses for your eyes, and your glasses with a camera, audio and Artificial Intelligence assistant become your everyday glasses too. OQON VISION is currently sold and shipped in Colombia.
 
 ## The problem: you shouldn't have to choose between seeing well and having the tech
 
@@ -99,6 +99,6 @@ Yes, with both.
 
 They are IPX5: they resist sweat and rain, but they are not submersible.
 
-### How much do they cost and what if they don't work for me?
+### How do I buy them, and what if they don't work for me?
 
-They cost $350,000 COP at launch price (list $500,000 COP), paid upfront by card, Bre-B or PSE. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.
+Payment is upfront by card, Bre-B or PSE. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.

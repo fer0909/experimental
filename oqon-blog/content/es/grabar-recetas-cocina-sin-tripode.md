@@ -9,7 +9,11 @@ updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: Gafas inteligentes OQON VISION vistas de lado sobre fondo blanco, con montura negra brillante, el logo de OQON en la varilla y los puntos del área táctil
 ---
-> Para grabar recetas de cocina sin trípode tienes cuatro opciones: apoyar el celular en algo estable de la cocina (una repisa, una pila de libros, el borde de un mueble), colgarlo sobre el mesón con un brazo o una pinza para lograr la toma desde arriba, llevarlo en un soporte de cuello, o grabar con gafas con cámara, que muestran la receta desde tus ojos y te dejan las dos manos para cocinar. Sea cual sea la forma, lo que más pesa en el resultado es la luz suave de lado, el encuadre limpio y los movimientos decididos. Con OQON VISION, doble toque empieza a grabar y otro toque detiene. Cuestan $350.000 de lanzamiento (precio de lista $500.000).
+> Para grabar recetas de cocina sin trípode tienes cuatro opciones: apoyar el celular en algo estable de la cocina (una repisa, una pila de libros, el borde de un mueble), colgarlo sobre el mesón con un brazo o una pinza para lograr la toma desde arriba, llevarlo en un soporte de cuello, o grabar con gafas con cámara, que muestran la receta desde tus ojos y te dejan las dos manos para cocinar. Sea cual sea la forma, lo que más pesa en el resultado es la luz suave de lado, el encuadre limpio y los movimientos decididos. Con OQON VISION, doble toque empieza a grabar y otro toque detiene.
+
+![Infografía: 4 formas de grabar recetas de cocina sin trípode (celular apoyado, celular colgado desde arriba, soporte de cuello y gafas con cámara) con su ángulo, qué hay que montar y para qué sirve cada una, más 3 claves: luz suave de lado, acción al centro y entra, haz y sal](/img/grabar-recetas-cocina-sin-tripode/infografia-4-formas-es.jpg)
+
+*Infografía: OQON*
 
 ## Por qué cuesta tanto grabar una receta
 

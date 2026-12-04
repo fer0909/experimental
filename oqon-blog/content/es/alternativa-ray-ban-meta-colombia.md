@@ -1,15 +1,15 @@
 ---
 title: Alternativa a las Ray-Ban Meta en Colombia: precio y qué comparar
-description: ¿Buscas una alternativa a las Ray-Ban Meta en Colombia? Precios verificados, qué comparar antes de comprar (cámara, archivos, fórmula, garantía) y cuándo tiene sentido OQON VISION a $350.000.
+description: ¿Buscas una alternativa a las Ray-Ban Meta en Colombia? Precios verificados, qué comparar antes de comprar (cámara, archivos, fórmula, garantía) y cuándo tiene sentido OQON VISION.
 slug: alternativa-ray-ban-meta-colombia
 lang: es
 pair: ray-ban-meta-alternatives
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-01-2048_a0585c74-b2de-49b5-9a11-1e67829d169c.jpg?v=1788895999
 imageAlt: Gafas inteligentes OQON VISION en vista de tres cuartos, con marco negro brillante, lentes transparentes, la cámara redonda en la esquina superior del marco y el logo OQON en la varilla
 ---
-> Si buscas una alternativa a las Ray-Ban Meta en Colombia, compara primero el uso que les vas a dar. Las Ray-Ban Meta Gen 2 se venden oficialmente en el país desde $1.860.000 y desde $2.080.000 en versión para fórmula. OQON VISION cuesta $350.000 de lanzamiento (precio de lista $500.000) y cubre lo que la mayoría usa a diario: fotos y video con las manos libres, un asistente de voz optimizado para español, recordatorios al oído, música y llamadas con audio abierto. Tus fotos y videos no se suben a ninguna nube y la garantía se hace efectiva en Colombia.
+> Si buscas una alternativa a las Ray-Ban Meta en Colombia, compara primero el uso que les vas a dar. Las Ray-Ban Meta Gen 2 se venden oficialmente en el país desde $1.860.000 y desde $2.080.000 en versión para fórmula. OQON VISION cubre lo que la mayoría usa a diario: fotos y video con las manos libres, un asistente de voz optimizado para español, recordatorios al oído, música y llamadas con audio abierto. Tus fotos y videos no se suben a ninguna nube y la garantía se hace efectiva en Colombia.
 
 ## ¿Por qué tanta gente busca una alternativa a las Ray-Ban Meta?
 
@@ -27,7 +27,7 @@ Estos son los precios oficiales de entrada publicados cuando llegaron al país. 
 | Ray-Ban Meta para lentes formulados | Desde $2.080.000 | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Oakley Meta HSTN | Desde $1.940.000 | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Oakley Meta Vanguard | Desde $2.430.000 | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350.000 de lanzamiento (lista $500.000) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | Consulta el precio vigente en oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Según la misma fuente, se venden en tiendas Ray-Ban y Oakley, Sunglass Hut, Ópticas GMO y otros distribuidores autorizados. Las Ray-Ban Display, el modelo con pantalla, se comercializan solo en Estados Unidos según [Portafolio](https://www.portafolio.co/tecnologia/la-compania-meta-frena-el-despliegue-internacional-de-las-gafas-ray-ban-display-estas-serian-las-razones-485915), así que no son una opción oficial en Colombia.
 
@@ -76,9 +76,7 @@ Son IPX5: resisten el sudor y la lluvia (no son sumergibles). Funcionan con Andr
 Depende de tu uso:
 
 - **Elige unas Ray-Ban Meta** si la marca y el diseño son parte de lo que buscas, si la máxima resolución de cámara es tu prioridad y si el presupuesto de $1.860.000 en adelante no es un problema.
-- **Elige OQON VISION** si quieres capturar, preguntar, recibir recordatorios, escuchar música y contestar llamadas con las manos libres, con un asistente optimizado para español, archivos que no pasan por ninguna nube y soporte en Colombia, por $350.000 de lanzamiento.
-
-La diferencia de precio entre las dos opciones de entrada supera $1.500.000. Para muchas personas, eso paga los lentes formulados y deja dinero de sobra.
+- **Elige OQON VISION** si quieres capturar, preguntar, recibir recordatorios, escuchar música y contestar llamadas con las manos libres, con un asistente optimizado para español, archivos que no pasan por ninguna nube y soporte en Colombia.
 
 ## Cómo comprar OQON VISION
 
@@ -97,7 +95,7 @@ Si quieres ver el panorama completo de precios, revisa la guía de [gafas inteli
 
 ### ¿Cuál es la mejor alternativa a las Ray-Ban Meta en Colombia?
 
-Depende de tu uso. Si quieres fotos y video con las manos libres, un asistente de voz en español, recordatorios, música y llamadas, OQON VISION lo ofrece por $350.000 de lanzamiento, con garantía y soporte en Colombia.
+Depende de tu uso. Si quieres fotos y video con las manos libres, un asistente de voz en español, recordatorios, música y llamadas, OQON VISION lo ofrece con garantía y soporte en Colombia.
 
 ### ¿Cuánto cuestan las Ray-Ban Meta en Colombia?
 

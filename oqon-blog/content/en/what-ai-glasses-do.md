@@ -1,15 +1,15 @@
 ---
 title: What AI glasses actually do
-description: What AI glasses do day to day: hands-free photos and video, answers in your ear, describing what's in front of you, voice notes and reminders. What they don't do, and what OQON VISION costs.
+description: What AI glasses do day to day: hands-free photos and video, answers in your ear, describing what's in front of you, voice notes and reminders. What they don't do, and how to get OQON VISION.
 slug: what-ai-glasses-do
 lang: en
 pair: que-hacen-gafas-inteligencia-artificial
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: Side view of OQON VISION smart glasses with a glossy black frame, the OQON logo on the right temple and clear lenses, on a white background
 ---
-> AI glasses are everyday glasses with an assistant that talks to you in your ear, so you don't have to pull out your phone. OQON VISION takes photos and video hands-free, describes what's in front of you from a photo, records voice notes, delivers reminders to your ear, and plays music and calls through open-ear audio. They cost $350,000 COP at launch (list price $500,000 COP). OQON VISION is currently sold and shipped in Colombia.
+> AI glasses are everyday glasses with an assistant that talks to you in your ear, so you don't have to pull out your phone. OQON VISION takes photos and video hands-free, describes what's in front of you from a photo, records voice notes, delivers reminders to your ear, and plays music and calls through open-ear audio. OQON VISION is currently sold and shipped in Colombia.
 
 ## The real question: what are they good for?
 
@@ -79,9 +79,8 @@ So you don't buy on a wrong expectation:
 
 Yes. The glasses include clear and dark lenses without a prescription. If you wear glasses every day, prescription lenses are fitted at partner opticians (10 in Colombia) and sold separately. We explain it in [smart glasses with a prescription](/en/prescription-smart-glasses/).
 
-## Price, buying and guarantees
+## Buying and guarantees
 
-- **Price:** $350,000 COP at launch (list $500,000 COP).
 - **Buying:** payment upfront by card, Bre-B or PSE at oqonlabs.com. OQON VISION is currently sold and shipped in Colombia, with cost and time depending on the city (no shipping to Amazonas, Vichada or San Andrés).
 - **Returns:** 30 days with a 100% refund.
 - **Warranty:** 30 days against manufacturing defects, honored in Colombia.
@@ -121,6 +120,6 @@ Yes, with both.
 
 Yes. An activity LED lights up whenever the camera is active and cannot be turned off.
 
-### How much do they cost, and what if I'm not convinced?
+### How do I buy them, and what if I'm not convinced?
 
-They cost $350,000 COP at launch (list $500,000 COP). You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects in Colombia. OQON VISION is currently sold and shipped in Colombia.
+You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects in Colombia. OQON VISION is currently sold and shipped in Colombia.

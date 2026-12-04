@@ -5,11 +5,11 @@ slug: affordable-smart-glasses
 lang: en
 pair: gafas-inteligentes-colombia-precios
 date: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses in side profile, with the OQON logo engraved on the black temple and clear lenses
 ---
-> Affordable smart glasses give you the everyday basics: a camera for photos and video, open-ear speakers for music and calls, and in some models a voice assistant. In the U.S., Ray-Ban Meta Gen 2 starts at $379, so "affordable" depends on what you need. Before you pay, compare where your photos are stored, whether a light shows when the camera is on, whether you can add a prescription, and what support and returns look like. OQON VISION, currently sold and shipped in Colombia, is priced at 350,000 COP at launch.
+> Affordable smart glasses give you the everyday basics: a camera for photos and video, open-ear speakers for music and calls, and in some models a voice assistant. In the U.S., Ray-Ban Meta Gen 2 starts at $379, so "affordable" depends on what you need. Before you pay, compare where your photos are stored, whether a light shows when the camera is on, whether you can add a prescription, and what support and returns look like. OQON VISION is currently sold and shipped in Colombia.
 
 ## How much do smart glasses cost?
 
@@ -18,7 +18,7 @@ Prices vary a lot, and the gap is not only the brand. Here is a reference point 
 | Model | Price | Source |
 | --- | --- | --- |
 | Ray-Ban Meta (Gen 2) | From $379 | [Android Central](https://androidcentral.com/wearables/ray-ban-meta-gen-2) |
-| OQON VISION | 350,000 COP at launch (list price 500,000 COP) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | See the current price at oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Prescription versions and special lenses usually cost more than the starting price, so read what the base price includes. A lower sticker price only helps if the glasses do the things you'll use every week: capturing a moment, answering a call, or asking a quick question without taking out your phone.
 
@@ -87,7 +87,7 @@ See also our [guide to glasses with a camera](/en/glasses-with-camera/).
 
 ### What is the cheapest way to get smart glasses with a camera?
 
-Price depends on what you need. Ray-Ban Meta Gen 2 starts at $379 in the U.S. OQON VISION is 350,000 COP at launch (list price 500,000 COP) and is currently sold and shipped in Colombia.
+Price depends on what you need. Ray-Ban Meta Gen 2 starts at $379 in the U.S. OQON VISION is currently sold and shipped in Colombia; see the current price at oqonlabs.com.
 
 ### Are cheaper smart glasses worth it?
 

@@ -5,11 +5,11 @@ slug: marketing-para-odontologos-contenido
 lang: es
 pair: dentist-marketing-content
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-06-2048_238c5cf5-d799-4116-9e3a-b587a9139b23.jpg?v=1788896061
 imageAlt: Gafas inteligentes OQON VISION con marco negro y lentes transparentes, vista desde atrás que muestra las varillas y el interior del marco
 ---
-> Para crear contenido de tu consultorio sin interrumpir la consulta, necesitas capturar con las manos libres y, sobre todo, tener el consentimiento del paciente antes de grabar. Unas gafas con cámara como OQON VISION (desde $350.000 COP de lanzamiento) toman una foto con un toque y graban video con doble toque, y el material queda en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Lo más importante no es la cámara: es el permiso del paciente, idealmente por escrito y para un uso específico.
+> Para crear contenido de tu consultorio sin interrumpir la consulta, necesitas capturar con las manos libres y, sobre todo, tener el consentimiento del paciente antes de grabar. Unas gafas con cámara como OQON VISION toman una foto con un toque y graban video con doble toque, y el material queda en las gafas hasta que lo importas a tu celular por Wi-Fi directo, sin subirlo a ninguna nube. Lo más importante no es la cámara: es el permiso del paciente, idealmente por escrito y para un uso específico.
 
 ## El problema: tu trabajo es visual, pero tus manos están ocupadas
 
@@ -102,9 +102,9 @@ Sí. El LED de actividad se enciende siempre que la cámara está activa y no se
 
 Sí. Los lentes formulados se montan en ópticas aliadas y se venden por separado. Hay 10 ópticas aliadas en Colombia.
 
-### ¿Cuánto cuestan y qué pasa si no me sirven?
+### ¿Cómo se compran y qué pasa si no me sirven?
 
-OQON VISION cuesta $350.000 COP de lanzamiento (precio de lista $500.000 COP). El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
+El pago es por anticipado con tarjeta, Bre-B o PSE. Tienes 30 días para devolverlas y recibir el 100% de tu dinero, y 30 días de garantía contra defectos de fabricación en Colombia.
 
 ### ¿Venden para clínicas con varios profesionales?
 

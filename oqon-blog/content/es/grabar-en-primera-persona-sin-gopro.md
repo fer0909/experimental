@@ -5,11 +5,11 @@ slug: grabar-en-primera-persona-sin-gopro
 lang: es
 pair: how-to-record-pov-videos
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-06-2048_238c5cf5-d799-4116-9e3a-b587a9139b23.jpg?v=1788896061
 imageAlt: Gafas inteligentes OQON VISION vistas desde atrás, con montura negra brillante, lentes transparentes y las varillas abiertas donde van el audio abierto y los controles táctiles
 ---
-> Para grabar en primera persona (POV) sin una GoPro tienes dos caminos: poner el celular cerca de tus ojos o de tu pecho con un soporte (una pinza en la visera de una gorra, un soporte de cuello o un arnés de pecho), o usar gafas con cámara, que ya graban a la altura de tus ojos. El celular sirve si ya lo tienes y aceptas montar el soporte y arriesgar alguna caída; las gafas sirven cuando quieres grabar lo que haces en el día a día sin armar nada. Con OQON VISION, doble toque empieza a grabar y otro toque detiene. Cuestan $350.000 de lanzamiento (precio de lista $500.000).
+> Para grabar en primera persona (POV) sin una GoPro tienes dos caminos: poner el celular cerca de tus ojos o de tu pecho con un soporte (una pinza en la visera de una gorra, un soporte de cuello o un arnés de pecho), o usar gafas con cámara, que ya graban a la altura de tus ojos. El celular sirve si ya lo tienes y aceptas montar el soporte y arriesgar alguna caída; las gafas sirven cuando quieres grabar lo que haces en el día a día sin armar nada. Con OQON VISION, doble toque empieza a grabar y otro toque detiene.
 
 ## Qué es un video POV y por qué engancha
 

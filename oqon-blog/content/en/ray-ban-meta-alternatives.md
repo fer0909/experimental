@@ -5,11 +5,11 @@ slug: ray-ban-meta-alternatives
 lang: en
 pair: alternativa-ray-ban-meta-colombia
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-01-2048_a0585c74-b2de-49b5-9a11-1e67829d169c.jpg?v=1788895999
 imageAlt: Three-quarter view of OQON VISION smart glasses with a glossy black frame, clear lenses, a round camera at the top corner of the frame and the OQON logo on the temple
 ---
-> The best Ray-Ban Meta alternative is the one that matches how you'll actually use the glasses. Ray-Ban Meta (Gen 2) starts at $379 in the U.S. OQON VISION covers the everyday basics, hands-free photos and video, a voice assistant, reminders in your ear, and open-ear music and calls, for $350,000 COP at launch (list price $500,000 COP). Photos and video never go to a cloud. OQON VISION is currently sold and shipped in Colombia.
+> The best Ray-Ban Meta alternative is the one that matches how you'll actually use the glasses. Ray-Ban Meta (Gen 2) starts at $379 in the U.S. OQON VISION covers the everyday basics, hands-free photos and video, a voice assistant, reminders in your ear, and open-ear music and calls. Photos and video never go to a cloud. OQON VISION is currently sold and shipped in Colombia.
 
 ## Why people look for a Ray-Ban Meta alternative
 
@@ -28,7 +28,7 @@ In Colombia, where OQON VISION is sold, the official starting prices published w
 | Ray-Ban Meta (Gen 2) | From $1,860,000 COP | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Ray-Ban Meta for prescription lenses | From $2,080,000 COP | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
 | Oakley Meta HSTN | From $1,940,000 COP | [Enter.co](https://enter.co/chips-bits/gadgets/ray-ban-meta-y-oakley-meta-ya-estan-en-colombia-precios-funciones-y-donde-comprarlas) |
-| OQON VISION | $350,000 COP at launch (list $500,000 COP) | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
+| OQON VISION | See the current price at oqonlabs.com | [oqonlabs.com](https://www.oqonlabs.com/producto/oqon-vision) |
 
 Prices change by store, so check the current one before you pay.
 
@@ -75,7 +75,7 @@ They're rated IPX5, so they handle sweat and rain (they aren't submersible). The
 ## Which one makes sense for you?
 
 - **Go with Ray-Ban Meta** if the brand and frame styles are part of the appeal, top camera resolution matters most, and the price isn't a concern.
-- **Go with OQON VISION** if you live in Colombia and want hands-free capture, a voice assistant, reminders, music and calls, with files that never touch a cloud and support from real people, for $350,000 COP at launch.
+- **Go with OQON VISION** if you live in Colombia and want hands-free capture, a voice assistant, reminders, music and calls, with files that never touch a cloud and support from real people.
 
 ## How to buy OQON VISION
 
@@ -91,7 +91,7 @@ For the bigger picture, read [what AI glasses actually do](/en/what-ai-glasses-d
 
 ### What is a good alternative to Ray-Ban Meta?
 
-It depends on how you'll use them. If you want hands-free photos and video, a voice assistant, reminders, music and calls, OQON VISION does that for $350,000 COP at launch. It's currently sold and shipped in Colombia.
+It depends on how you'll use them. If you want hands-free photos and video, a voice assistant, reminders, music and calls, OQON VISION does that. It's currently sold and shipped in Colombia.
 
 ### How much do Ray-Ban Meta glasses cost?
 

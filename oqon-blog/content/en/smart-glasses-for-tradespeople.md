@@ -5,11 +5,11 @@ slug: smart-glasses-for-tradespeople
 lang: en
 pair: gafas-con-camara-para-oficios-y-talleres
 date: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-07-2048_4ae15e52-d492-47d6-9f75-df314423d088.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses folded on a white background, with a black frame, clear lenses and the camera visible at the left corner of the frame
 ---
-> Camera glasses let a tradesperson record the before, during and after of every job without putting down the tool: one tap takes a photo and a double tap records video. OQON VISION ($350,000 COP launch price, list $500,000 COP) keeps everything on the glasses until you import it to your phone over direct Wi-Fi, with no cloud upload. Use them only with the knowledge of the people around you and with the client's permission to photograph their space. OQON VISION is currently sold and shipped in Colombia.
+> Camera glasses let a tradesperson record the before, during and after of every job without putting down the tool: one tap takes a photo and a double tap records video. OQON VISION keeps everything on the glasses until you import it to your phone over direct Wi-Fi, with no cloud upload. Use them only with the knowledge of the people around you and with the client's permission to photograph their space. OQON VISION is currently sold and shipped in Colombia.
 
 ## The problem: good work nobody can prove
 
@@ -105,6 +105,6 @@ They are IPX5: they resist sweat and rain but are not submersible.
 
 Yes. Prescription lenses are fitted at partner opticians in Colombia and sold separately.
 
-### How much do they cost and what if they don't work for me?
+### How do I buy them, and what if they don't work for me?
 
-OQON VISION costs $350,000 COP at launch (list price $500,000 COP). Payment is upfront by card, Bre-B or PSE at oqonlabs.com. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.
+Payment is upfront by card, Bre-B or PSE at oqonlabs.com. You have 30 days to return them for a 100% refund, plus a 30-day warranty against manufacturing defects, honored in Colombia.

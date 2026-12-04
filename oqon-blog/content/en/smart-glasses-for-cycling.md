@@ -5,11 +5,11 @@ slug: smart-glasses-for-cycling
 lang: en
 pair: gafas-para-moto-y-ciclismo
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-03-2048_16b121ea-2219-40f9-ad31-3eebbaf546bf.jpg?v=1788896060
 imageAlt: Front view of OQON VISION smart glasses with a glossy black frame and clear lenses, with the camera on one corner of the frame and the activity LED on the other
 ---
-> Smart glasses are useful for cycling when you use them for what they're good at: recording your ride from your own point of view with a double tap before you set off, taking a call without pulling out your phone, and listening to music with your ears open so you can still hear traffic. They are not a substitute for a helmet or certified eye protection, and you shouldn't be fiddling with them while you ride. Headphone rules vary by state; California, for example, bans earphones covering, resting on or inserted in both ears while riding. OQON VISION costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> Smart glasses are useful for cycling when you use them for what they're good at: recording your ride from your own point of view with a double tap before you set off, taking a call without pulling out your phone, and listening to music with your ears open so you can still hear traffic. They are not a substitute for a helmet or certified eye protection, and you shouldn't be fiddling with them while you ride. Headphone rules vary by state; California, for example, bans earphones covering, resting on or inserted in both ears while riding. OQON VISION is currently sold and shipped in Colombia.
 
 ## Three different things people mean by "cycling glasses"
 

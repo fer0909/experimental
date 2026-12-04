@@ -9,7 +9,11 @@ updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-05-2048_02c4b971-9a93-4fd9-b2cb-ad09f5dfc13a.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses in side profile on a white background, glossy black frame with the OQON logo on the temple and the touch-area dots
 ---
-> To record a cooking video, pick one of four setups: prop your phone on something stable in the kitchen (a shelf, a stack of cookbooks, the top of a cabinet), hang it above the counter with an arm or clamp for the overhead shot, wear it on a neck mount, or film with camera glasses, which show the recipe from your eyes and leave both hands free to cook. Whatever you choose, what matters most is soft side lighting, a clean frame and deliberate movements. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> To record a cooking video, pick one of four setups: prop your phone on something stable in the kitchen (a shelf, a stack of cookbooks, the top of a cabinet), hang it above the counter with an arm or clamp for the overhead shot, wear it on a neck mount, or film with camera glasses, which show the recipe from your eyes and leave both hands free to cook. Whatever you choose, what matters most is soft side lighting, a clean frame and deliberate movements. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION is currently sold and shipped in Colombia.
+
+![Infographic: 4 ways to record a cooking video without a tripod (propped phone, hanging overhead phone, neck mount and camera glasses) with the angle, what you mount and what each is best for, plus 3 keys: soft side light, action in the center, and in, act, out](/img/how-to-record-a-cooking-video/infographic-4-ways-en.jpg)
+
+*Infographic: OQON*
 
 ## Why filming a recipe is harder than it looks
 

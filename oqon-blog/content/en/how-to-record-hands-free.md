@@ -5,11 +5,11 @@ slug: how-to-record-hands-free
 lang: en
 pair: como-grabar-sin-usar-las-manos
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-04
 image: https://cdn.shopify.com/s/files/1/0758/5130/0999/files/oqon-vision-07-2048_4ae15e52-d492-47d6-9f75-df314423d088.jpg?v=1788896060
 imageAlt: OQON VISION smart glasses folded, glossy black frame with clear lenses, seen from the front with the camera on one corner of the frame and the activity LED on the other
 ---
-> There are four practical ways to record video hands-free: your phone with a timer or an app's hands-free mode, your phone on a tripod or mount, an action cam on a chest or head strap, and camera glasses. A tripod works when you stay in one spot, a strap mount works for sports, and camera glasses work when you're moving around and want to capture what you see without setting anything up. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION costs $350,000 COP at launch (list price $500,000 COP) and is currently sold and shipped in Colombia.
+> There are four practical ways to record video hands-free: your phone with a timer or an app's hands-free mode, your phone on a tripod or mount, an action cam on a chest or head strap, and camera glasses. A tripod works when you stay in one spot, a strap mount works for sports, and camera glasses work when you're moving around and want to capture what you see without setting anything up. On OQON VISION, a double tap starts video and another tap stops it. OQON VISION is currently sold and shipped in Colombia.
 
 ## Why hands-free recording is harder than it sounds
 
